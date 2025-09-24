@@ -1,6 +1,6 @@
 export default function Resorts(props)
 {
-    const rating = 4.1;
+    
     
     return(<div id="individualResort">
         
@@ -8,8 +8,8 @@ export default function Resorts(props)
         <h3 id="hotelName">Indonesia</h3>
         <p>Gilli Air Hotel</p>
         
-        {rating > 4.0 ? (<p style={{ color:"green" }}>{rating} ★</p>) : (<p style={{ color:"red" }}>{rating} ★</p>)}
-        <p>$589/night</p>
+        {props.Newrating > 4.0 ? (<p style={{ color:"green" }}>{props.Newrating} ★</p>) : (<p style={{ color:"red" }}>{props.Newrating} ★</p>)}
+        <p>{props.price}</p>
     </div>
     );
 };
